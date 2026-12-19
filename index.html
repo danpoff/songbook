@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#191022">
+  <title>Songbook</title>
+  <link rel="stylesheet" href="./style.css?v=10">
+  <script src="./songbook.js?v=10" defer></script>
+</head>
+<body>
+  <main id="app">
+    <header class="toolbar">
+      <h1>Songbook</h1>
+      <label class="sr-only" for="search">Search songs or artists</label>
+      <input id="search" type="search" placeholder="Search songs or artists" autocomplete="off" disabled>
+    </header>
+    <section class="index" aria-label="Songbook index">
+      <div class="index-scroll" id="index-scroll" tabindex="0">
+        <p id="summary" role="status">Loading songs…</p>
+        <div id="catalog"></div>
+      </div>
+      <nav class="alphabet" aria-label="Artist alphabet">
+        <button id="letter-grid" type="button" aria-label="Open alphabet picker" disabled>A–Z</button>
+        <div id="rail"></div>
+        <output id="letter-preview" aria-hidden="true" hidden></output>
+      </nav>
+    </section>
+    <dialog id="alphabet-dialog" aria-labelledby="alphabet-title">
+      <h2 id="alphabet-title">Jump to an artist</h2>
+      <div id="letters"></div>
+      <form method="dialog"><button>Close</button></form>
+    </dialog>
+  </main>
+</body>
+</html>
