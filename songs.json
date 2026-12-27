@@ -132,6 +132,10 @@
     "artist": "The B-52's"
   },
   {
+    "title": "I Want It That Way",
+    "artist": "Backstreet Boys"
+  },
+  {
     "title": "Good Vibrations ( Live )",
     "artist": "The Beach Boys"
   },
@@ -296,8 +300,16 @@
     "artist": "The Chainsmokers ft. Halsey"
   },
   {
+    "title": "The Devil Went Down to Georgia",
+    "artist": "The Charlie Daniels Band"
+  },
+  {
     "title": "25 or 6 to 4",
     "artist": "Chicago"
+  },
+  {
+    "title": "Sailing",
+    "artist": "Christopher Cross"
   },
   {
     "title": "Johnny B. Goode",
@@ -556,6 +568,14 @@
     "artist": "Franz Ferdinand"
   },
   {
+    "title": "How to Save a Life",
+    "artist": "The Fray"
+  },
+  {
+    "title": "Wii Sports (Nintendo Cover)",
+    "artist": "Gamehog"
+  },
+  {
     "title": "Still Alive",
     "artist": "GLaDOS"
   },
@@ -582,6 +602,10 @@
   {
     "title": "Lifestyles of the Rich and Famous",
     "artist": "Good Charlotte"
+  },
+  {
+    "title": "The Wreck of the Edmund Fitzgerald",
+    "artist": "Gordon Lightfoot"
   },
   {
     "title": "21st Century Breakdown",
@@ -786,6 +810,10 @@
   {
     "title": "The Power of Love",
     "artist": "Huey Lewis and the News"
+  },
+  {
+    "title": "Connected (Yours Forever) [In-Game Mix]",
+    "artist": "Hydelic"
   },
   {
     "title": "Believer",
@@ -1028,6 +1056,10 @@
     "artist": "Matchbox Twenty"
   },
   {
+    "title": "Phantom of the Opera Song",
+    "artist": "Me First and the Gimme Gimmes"
+  },
+  {
     "title": "Down Under",
     "artist": "Men at Work"
   },
@@ -1078,6 +1110,10 @@
   {
     "title": "Unwritten",
     "artist": "Natasha Bedingfield"
+  },
+  {
+    "title": "Breakfast",
+    "artist": "Newsboys"
   },
   {
     "title": "The Devil Went Down to Georgia",
@@ -1232,10 +1268,6 @@
     "artist": "Post Malone"
   },
   {
-    "title": "Such Great Heights",
-    "artist": "The Postal Service"
-  },
-  {
     "title": "Blurry",
     "artist": "Puddle of Mudd"
   },
@@ -1304,6 +1336,14 @@
     "artist": "Reel Big Fish"
   },
   {
+    "title": "Be My Escape",
+    "artist": "Relient K"
+  },
+  {
+    "title": "High Of 75",
+    "artist": "Relient K"
+  },
+  {
     "title": "Must Have Done Something Right",
     "artist": "Relient K"
   },
@@ -1314,6 +1354,10 @@
   {
     "title": "Bad Case of Loving You (Doctor, Doctor)",
     "artist": "Robert Palmer"
+  },
+  {
+    "title": "Paint It, Black",
+    "artist": "The Rolling Stones"
   },
   {
     "title": "What I Like About You",
@@ -1448,6 +1492,10 @@
     "artist": "Steve Miller Band"
   },
   {
+    "title": "Chicago",
+    "artist": "Sufjan Stevens"
+  },
+  {
     "title": "Every Morning",
     "artist": "Sugar Ray"
   },
@@ -1532,6 +1580,10 @@
     "artist": "Toto"
   },
   {
+    "title": "Hey, Soul Sister",
+    "artist": "Train"
+  },
+  {
     "title": "We're Not Gonna Take It",
     "artist": "Twisted Sister"
   },
@@ -1546,6 +1598,10 @@
   {
     "title": "Ice Ice Baby",
     "artist": "Vanilla Ice"
+  },
+  {
+    "title": "Best I Ever Had (Grey Sky Morning)",
+    "artist": "Vertical Horizon"
   },
   {
     "title": "Everything You Want",
